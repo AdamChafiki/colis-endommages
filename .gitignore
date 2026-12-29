@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+*.zip
+*.pt
+!model.pt
+.streamlit/secrets.toml

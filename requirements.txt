@@ -1,0 +1,8 @@
+# Version CPU de PyTorch, pour Streamlit Cloud (pas de GPU).
+# Pour entrainer sur GPU, voir README.md.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+streamlit==1.69.0
+scikit-learn
+pillow
